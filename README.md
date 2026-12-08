@@ -36,6 +36,7 @@ microbiome research in paediatric brain tumours.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Singularity](https://img.shields.io/badge/Singularity-1A1A2E?style=flat-square&logoColor=white)
 ![SLURM](https://img.shields.io/badge/SLURM%2FHPC-CC0000?style=flat-square&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
@@ -44,21 +45,14 @@ microbiome research in paediatric brain tumours.
 
 **[mesa](https://github.com/cruk-mi/mesa)** — R package for Methylation Enrichment Sequencing Analysis.
 Provides tidy, Bioconductor-compatible tools for MBD-seq QC, normalisation, and differential methylation.
-Developed at CRUK National Biomarker Centre.
-`R` `Bioconductor` `MBD-seq` `epigenomics`
+Developed at CRUK National Biomarker Centre. On Bioconductor, 85 % test coverage, CI with R CMD check, BiocCheck and multi-platform releases.
+`R` `Bioconductor` `MBD-seq` `epigenomics` `GitHub Actions`
 
 ---
 
-**[MIMIC-tumor-microbiome-pipeline](https://github.com/fpmartinez10/MIMIC-tumor-microbiome-pipeline)** — Metagenomics and metatranscriptomics pipeline for gut microbiome profiling in pediatric brain tumor patients (MIMIC cohort).
-Covers human read removal (GRCh38 + CHM13), Kraken2 classification, Bracken2 abundance re-estimation, alpha/beta diversity analysis, and downstream R analysis across tumor subclasses.
+**[MIMIC-tumor-microbiome-pipeline](https://github.com/fpmartinez10/MIMIC-tumor-microbiome-pipeline)** — Metagenomics and metatranscriptomics pipeline for gut microbiome profiling in paediatric brain tumour patients (MIMIC cohort).
+Covers human read removal (GRCh38 + CHM13), Kraken2 classification, Bracken2 abundance re-estimation, alpha/beta diversity analysis, and downstream R analysis across tumour subclasses.
 `Kraken2` `Bracken2` `Snakemake` `Metagenomics` `R`
-
----
-
-**[hpc-nextflow-templates](https://github.com/fpmartinez10/hpc-nextflow-templates)** — Production-ready
-Nextflow DSL2 skeleton workflows for SLURM HPC environments: executor config, per-process resource profiles,
-Singularity execution, and GitHub Actions CI.
-`Nextflow` `SLURM` `Singularity` `GitHub Actions`
 
 ---
 
