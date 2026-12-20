@@ -1,7 +1,6 @@
 ## Felipe P. Martinez
 
 **Scientific Software Engineer** · Senior Bioinformatician at the [CRUK National Biomarker Centre](https://cruknbc.org), Manchester.
-UK-based with a Global Talent visa: no sponsorship needed.
 
 I build production software for research: Nextflow pipelines for DNA methylation and NGS data on SLURM HPC,
 the [mesa](https://github.com/cruk-mi/mesa) R package, CI/CD on GitLab and GitHub, and an MCP server that lets
